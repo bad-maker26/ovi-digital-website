@@ -1,0 +1,9 @@
+{
+  "name": "ovi-digital-website",
+  "version": "1.0.0",
+  "description": "Ovi Digital Web Design Studio",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  }
+}
